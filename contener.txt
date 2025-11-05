@@ -1,0 +1,74 @@
+Q1 :
+hay from message1
+// because it is the only method in the program
+
+---------------------------------------------
+
+Q2 :
+hay from message1
+hay from message2
+// the Qualifier in message 1 and message2 depend on 1
+
+
+----------------------------------------
+
+Q3 :
+
+111111111
+hay from message 1
+hay from message 3
+hay from message 2
+
+
+222222222
+
+hay from message 3
+hay from message 1
+hay from message 2
+
+
+----------------------------------------
+
+Q4 :
+
+111111111
+hay from message 1
+hay from Main controller 
+hay from message 3
+hay from message 2
+
+
+222222222
+hay from message 1
+hay from message 3
+hay from Main controller 
+hay from message 2
+
+
+333333333
+hay from message 3
+hay from message 1
+hay from Main controller 
+hay from message 2
+
+444444444
+hay from message 3
+hay from message 1
+hay from message 2
+hay from Main controller 
+
+555555555
+hay from message3
+hay from message2
+hay from message1
+hay from Main controller
+
+
+--------------------------------------------
+
+
+
+
+
+
+
